@@ -3,10 +3,10 @@
 Repositori ini merupakan purwarupa **Sprint 1** untuk mata kuliah *Kecerdasan Buatan Praktis (MK230)*. Proyek ini berfungsi sebagai "otak sistem" (`core.py`) berbasis terminal untuk menginterpretasi, mengklasifikasi, dan mengekstrak umpan balik teks bebas dari peserta kegiatan/layanan menjadi data terstruktur berformat JSON murni.
 
 ## 👥 Anggota Kelompok 7
-1. [Nama Ketua Tim] - Ketua Tim / Lead Developer
-2. [Nama Anggota 1] - Anggota
-3. [Nama Anggota 2] - Anggota
-4. [Nama Anggota 3] - Anggota
+1. [Ahmad Basyaru Latif] - [2024230081] - Ketua Tim / Lead Developer
+2. [Fedli Yonaldi Johan] - [2024230068] - Anggota #tidak berpartisipasi
+3. [Muhammad Khafid] - [2024230098] - Anggota
+4. [Niar Ramadhani] - [2024230079] - Anggota
 
 ---
 
